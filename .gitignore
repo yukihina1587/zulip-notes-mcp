@@ -1,0 +1,6 @@
+# Build output
+/zulip-mcp
+
+# Local secrets
+.env
+.env.*
