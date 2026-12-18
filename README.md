@@ -41,3 +41,7 @@ claude mcp add zulip-notes \
 ```bash
 go test ./...
 ```
+
+## ライセンス
+
+MIT License（[LICENSE](./LICENSE) を参照）
